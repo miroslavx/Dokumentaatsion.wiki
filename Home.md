@@ -58,9 +58,9 @@
 
 ## 📄 Lisaressursid commit’ide kohta  
 📌 **Õppige rohkem commit’idest ja muudatuste jälgimisest GitHubis!**  
-- 🎨 [Commit'id Gitis – Bauhausi stiilis](https://github.com/miroslavx/Dokumentaatsion/wiki/Commit'id-Gitis)  
-- 🟥 [Giti jälgimine GitHubis – Avangardi stiilis](https://github.com/miroslavx/Dokumentaatsion/wiki/Giti-j%C3%A4lgimine-GitHubis)  
-- 🤹 [Postmodernistlik lähenemine Gitile](https://github.com/miroslavx/Dokumentaatsion/wiki/l%C3%A4henemine-Gitile)  
+- 🎨 [Commit'id Gitis ](https://github.com/miroslavx/Dokumentaatsion/wiki/Commit'id-Gitis)  
+- 🟥 [Giti jälgimine GitHubis ](https://github.com/miroslavx/Dokumentaatsion/wiki/Giti-j%C3%A4lgimine-GitHubis)  
+- 🤹 [lähenemine Gitile](https://github.com/miroslavx/Dokumentaatsion/wiki/l%C3%A4henemine-Gitile)  
 
 ---
 
