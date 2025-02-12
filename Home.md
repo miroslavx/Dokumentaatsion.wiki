@@ -1,3 +1,4 @@
+---
 # 🎓 Welcome to the **It_Burdyga Wiki!**  
 
 👋 Tere tulemast **It_Burdyga** projekti Wiki lehele!  
@@ -55,11 +56,11 @@
 
 ---
 
-## ℹ️ Üldinfo  
-📌 See projekt on loodud selleks, et parandada teadmisi **Gitist ja GitHubist**. Siin leiate praktilisi ülesandeid ja juhiseid, mis aitavad mõista versioonihalduse ja meeskonnatöö põhimõtteid.  
-
-📄 **Loe lisaks**: [README.md](https://github.com/miroslavx/Dokumentaatsion/blob/main/README.md) – leiate rohkem infot projekti eesmärkide ja töövoogude kohta.  
- 
+## 📄 Lisaressursid commit’ide kohta  
+📌 **Õppige rohkem commit’idest ja muudatuste jälgimisest GitHubis!**  
+- 🎨 [Commit'id Gitis – Bauhausi stiilis](https://github.com/miroslavx/Dokumentaatsion/wiki/Commit'id-Gitis)  
+- 🟥 [Giti jälgimine GitHubis – Avangardi stiilis](https://github.com/miroslavx/Dokumentaatsion/wiki/Giti-j%C3%A4lgimine-GitHubis)  
+- 🤹 [Postmodernistlik lähenemine Gitile](https://github.com/miroslavx/Dokumentaatsion/wiki/l%C3%A4henemine-Gitile)  
 
 ---
 
@@ -69,4 +70,4 @@
 - 🔄 **Tehke Pull Request**, kui soovite sisu täiendada või parandada.  
 - 🚀 **Jagage oma teadmisi!**  
 
-📌 **Kui teil on küsimusi või ettepanekuid, lisage need Issues sektsiooni või tehke Pull Request!** 🚀  
+📌 **Kui teil on küsimusi või ettepanekuid, lisage need Issues sektsiooni või tehke Pull Request!** 🚀
